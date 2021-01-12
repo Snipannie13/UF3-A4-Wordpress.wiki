@@ -1,14 +1,3 @@
 Bienvenidos a la instalación de WordPress en local
-1-Descargamos el xampp que lo encontraremos en google.
-
-2-Una vez descargado lo abrimos. 
-
-3-Se nos abrirá la siguiente pestaña, clicamos en siguiente
-
-4-Con todas las opciones validadas le damos a siguiente 
-
-5-Elegimos la carpeta donde queremos introducir en la aplicción anteriormente instalada xampp
-
-6-Elegimos el idioma que queremos y le damos a seleccionar
-
-7-
+1-Se recomienda desactivar el antivirus hasta que se instalen los componentes ya que puede complicarnos la instalación.
+![](https://github.com/TupoJohn/UF3_A4-Wordpress/raw/main/1.%20Se%20recomienda%20desactivar%20el%20antivirus%20hasta%20que%20se%20instalen%20los%20componentes%20ya%20que%20puede%20obstaculizar%20la%20instalaci%C3%B3n..PNG)
